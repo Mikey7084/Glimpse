@@ -1,0 +1,19 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+<linearGradient id="tile" x2=".42" y2="1"><stop stop-color="#77f4ed"/><stop offset=".48" stop-color="#2288f6"/><stop offset="1" stop-color="#3730bd"/></linearGradient>
+<linearGradient id="glass" x2="0" y2="1"><stop stop-color="#324599"/><stop offset="1" stop-color="#101340"/></linearGradient>
+<linearGradient id="rim" x2="0" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#bdeaff"/></linearGradient>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="17"/></filter>
+<rect id="base" x="100" y="100" width="824" height="824" rx="186"/>
+<rect id="pane" x="198" y="252" width="628" height="520" rx="80"/>
+</defs>
+<use xlink:href="#base" y="20" fill="#121039" opacity=".35" filter="url(#shadow)"/>
+<use xlink:href="#base" fill="url(#tile)" stroke="#fff" stroke-opacity=".45" stroke-width="5"/>
+<use xlink:href="#pane" fill="#101057" opacity=".55" y="29" filter="url(#shadow)"/>
+<use xlink:href="#pane" fill="url(#rim)"/>
+<path d="M222 366H802V692Q802 748 746 748H278Q222 748 222 692Z" fill="url(#glass)"/>
+<g fill="#4667be"><circle cx="270" cy="309" r="16"/><circle cx="320" cy="309" r="16"/><circle cx="370" cy="309" r="16"/></g>
+<g fill="none" stroke-width="48" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="white" d="M399 477L313 557L399 637M625 477L711 557L625 637"/>
+<path stroke="#51f4de" d="M549 449L475 665"/>
+</g></svg>

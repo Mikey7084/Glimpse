@@ -1,0 +1,7 @@
+Glimpse • Plain text
+
+The line below should appear exactly as written.
+
+<strong>This is text, not a web page.</strong>
+
+Café · 日本語 · مرحبا · 🌍

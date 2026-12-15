@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="400" viewBox="0 0 660 400">
+<defs>
+<linearGradient id="sky" x2=".8" y2="1"><stop stop-color="#ecf7ff"/><stop offset="1" stop-color="#d9e9ff"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#45dcce"/><stop offset="1" stop-color="#3f67ee"/></linearGradient>
+</defs>
+<rect width="660" height="400" fill="url(#sky)"/>
+<path d="M0 338Q110 300 293 359T660 308V400H0Z" fill="url(#wave)" opacity=".12"/>
+<path d="M0 366Q150 410 395 354T660 362V400H0Z" fill="url(#wave)" opacity=".17"/>
+<g font-family="DejaVu Sans" text-anchor="middle" fill="#183260">
+<text x="330" y="65" font-size="31" font-weight="bold">Install Glimpse</text>
+<text x="330" y="96" font-size="16">Drag Glimpse into the Applications folder.</text>
+</g>
+<g fill="white" fill-opacity=".74" stroke="#ccdfef"><rect x="74" y="132" width="192" height="183" rx="30"/><rect x="394" y="132" width="192" height="183" rx="30"/></g>
+<path d="M296 209H362M340 187L362 209L340 231" stroke="url(#wave)" stroke-linecap="round" stroke-linejoin="round" stroke-width="9" fill="none"/>
+</svg>

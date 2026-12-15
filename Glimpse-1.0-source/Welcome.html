@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<title>Glimpse</title>
+<style>
+:root{color-scheme:light dark;--base:#f5f8fd;--fg:#162942;--card:#ffffffb8;--line:#1d4c821c;--blue:#1565da}
+@media(prefers-color-scheme:dark){:root{--base:#12171f;--fg:#edf5ff;--card:#232d3ec9;--line:#acd9ff26;--blue:#81cfff}}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(ellipse at 48% 5%,#399afa21,transparent 65%),var(--base);color:var(--fg);font:15px -apple-system,system-ui}
+main{padding:36px 0;width:min(86vw,430px);text-align:center}
+img{width:116px}h1{font-size:39px;letter-spacing:-1.6px;margin:0;font-weight:650}p{opacity:.76;line-height:1.55;margin:8px auto 26px}
+section{background:var(--card);padding:0 20px;border-radius:17px;border:1px solid var(--line);box-shadow:0 10px 32px #10284b09}
+a{display:flex;align-items:center;color:inherit;text-decoration:none;gap:12px;text-align:left;padding:16px 0;font-weight:500}
+a+a{border-top:1px solid var(--line)}a:hover{color:var(--blue)}
+svg{width:21px;height:21px;stroke:var(--blue);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+kbd{margin-left:auto;opacity:.76;font:13px -apple-system,system-ui;background:var(--line);border-radius:6px;padding:4px 8px}
+small{display:block;margin-top:21px;opacity:.6}
+@media(prefers-reduced-motion:no-preference){main{animation:appear .14s ease-out}@keyframes appear{from{opacity:.1;transform:translateY(6px)}}}
+@media(max-width:430px){main{width:93vw;padding:14px 0}img{width:82px}h1{font-size:30px}section{padding:0 12px}a{gap:8px;font-size:14px}kbd{white-space:nowrap}p{margin:10px 10px 16px}}
+</style>
+<main><img src="Preview.png" alt=""><h1>Glimpse</h1><p>Drop files or folders here to open them in new tabs.</p>
+<section>
+<a href="glimpse:open"><svg viewBox="0 0 24 24"><path d="M2 19V5q0-1 1-1h6l3 3h9q1 0 1 1v11q0 1-1 1H3q-1 0-1-1ZM2 10h20"/></svg>Open file or folder<kbd>⌘ O</kbd></a>
+<a href="glimpse:location"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>Enter a web address<kbd>⌘ L</kbd></a>
+<a href="glimpse:settings"><svg viewBox="0 0 24 24"><path d="M3 6h7m4 0h7M3 12h12m4 0h2M3 18h3m4 0h11"/><circle cx="12" cy="6" r="2"/><circle cx="17" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg>Viewer settings<kbd>⌘ ,</kbd></a>
+</section><small>⌘ F to find text &nbsp; · &nbsp; ⌥ ⌘ S for split view</small></main></html>
